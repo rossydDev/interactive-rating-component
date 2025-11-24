@@ -6,8 +6,8 @@ Este projeto é uma solução para o desafio **Interactive Rating Component** do
 
 | Nome | Link |
 | :--- | :--- |
-| **Visualização do Site (Live Demo)** | [Seu-Link-GitHub-Pages-AQUI] |
-| **Página do Desafio no FM** | [https://www.frontendmentor.io/challenges/interactive-rating-component-kYgfrZTv] |
+| **Visualização do Site (Live Demo)** | [https://rossyddev.github.io/interactive-rating-component/] |
+| **Página do Desafio no FM** | [https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI] |
 
 ---
 
@@ -37,7 +37,7 @@ O objetivo era construir um componente de classificação (rating) e garantir qu
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/seu-usuario/interactive-rating-component.git](https://github.com/seu-usuario/interactive-rating-component.git)
+    git clone [https://github.com/seu-usuario/interactive-rating-component.git]
     ```
 2.  **Abra o projeto:**
     Navegue até a pasta clonada e abra o arquivo `index.html` em seu navegador.
@@ -46,5 +46,5 @@ O objetivo era construir um componente de classificação (rating) e garantir qu
 
 ## 🤝 Autor
 
-* **Seu Nome/Usuário do GitHub**
-* **Frontend Mentor:** [@SeuUsernameDoFM](https://www.frontendmentor.io/profile/SeuUsernameDoFM)
+* **rossydDev**
+* **Frontend Mentor:** [@rossydDev](https://www.frontendmentor.io/profile/rossydDev)
